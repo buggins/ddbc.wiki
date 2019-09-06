@@ -9,6 +9,7 @@ Includes drivers for:
 * MySQL
 * SQLite
 * PostgreSQL
+* ODBC
 
 Sample code:
 
